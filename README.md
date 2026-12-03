@@ -6,8 +6,8 @@ REST API for a full-stack e-commerce application. It powers product catalog mana
 
 | App | URL |
 | --- | --- |
-| Frontend | [https://spring-e-com.vercel.app](https://spring-e-com.vercel.app) |
-| Backend API | [https://spring-e-com.duckdns.org](https://spring-e-com.duckdns.org) |
+| Frontend | [https://spring-e-com.eyadsharkawy.tech](https://spring-e-com.eyadsharkawy.tech) |
+| Backend API | [https://spring-e-com-api.eyadsharkawy.tech](https://spring-e-com-api.eyadsharkawy.tech) |
 
 ## Related repositories
 
@@ -97,7 +97,7 @@ The API is versioned to support backward compatibility. The legacy `/api/v1` nam
 
 - **Swagger UI**: When the application is running, you can explore and switch between the `v1` (deprecated) and `v2` api spec groups:
   - **Local Dev Server**: [http://localhost:8080/api-docs/index.html](http://localhost:8080/api-docs/index.html) (V2 pre-selected by default)
-  - **Production API**: [https://spring-e-com.duckdns.org/api-docs/index.html](https://spring-e-com.duckdns.org/api-docs/index.html)
+  - **Production API**: [https://spring-e-com-api.eyadsharkawy.tech/api-docs/index.html](https://spring-e-com-api.eyadsharkawy.tech/api-docs/index.html)
 - **Postman Collection**: A pre-configured Postman Collection is supplied in [docs/spring_e_com_postman_collection.json](docs/spring_e_com_postman_collection.json).
 
 ### Products (V2)
